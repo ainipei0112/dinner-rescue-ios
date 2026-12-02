@@ -1,0 +1,277 @@
+[
+  {
+    "category": "中式",
+    "name": "炒飯",
+    "emoji": "🍳"
+  },
+  {
+    "category": "中式",
+    "name": "鐵板燒",
+    "emoji": "🍽️"
+  },
+  {
+    "category": "中式",
+    "name": "牛肉麵",
+    "emoji": "🍜"
+  },
+  {
+    "category": "中式",
+    "name": "火鍋",
+    "emoji": "🍲"
+  },
+  {
+    "category": "中式",
+    "name": "滷味",
+    "emoji": "🍢"
+  },
+  {
+    "category": "中式",
+    "name": "鹹水雞",
+    "emoji": "🍗"
+  },
+  {
+    "category": "中式",
+    "name": "麻辣燙",
+    "emoji": "🌶️"
+  },
+  {
+    "category": "中式",
+    "name": "便當",
+    "emoji": "🍱"
+  },
+  {
+    "category": "中式",
+    "name": "臭豆腐",
+    "emoji": "🧄"
+  },
+  {
+    "category": "中式",
+    "name": "鹹酥雞",
+    "emoji": "🍗"
+  },
+  {
+    "category": "中式",
+    "name": "水餃",
+    "emoji": "🥟"
+  },
+  {
+    "category": "中式",
+    "name": "乾麵",
+    "emoji": "🥢"
+  },
+  {
+    "category": "中式",
+    "name": "鍋貼",
+    "emoji": "🥟"
+  },
+  {
+    "category": "中式",
+    "name": "炒米粉",
+    "emoji": "🍜"
+  },
+  {
+    "category": "中式",
+    "name": "雞肉飯",
+    "emoji": "🍚"
+  },
+  {
+    "category": "中式",
+    "name": "鴨肉飯",
+    "emoji": "🦆"
+  },
+  {
+    "category": "中式",
+    "name": "燴飯",
+    "emoji": "🍛"
+  },
+  {
+    "category": "中式",
+    "name": "燒肉飯",
+    "emoji": "🥩"
+  },
+  {
+    "category": "中式",
+    "name": "健康餐",
+    "emoji": "🥗"
+  },
+  {
+    "category": "中式",
+    "name": "永和豆漿",
+    "emoji": "🥛"
+  },
+  {
+    "category": "中式",
+    "name": "鐵板麵",
+    "emoji": "🍝"
+  },
+  {
+    "category": "中式",
+    "name": "羊肉爐",
+    "emoji": "🍲"
+  },
+  {
+    "category": "中式",
+    "name": "薑母鴨",
+    "emoji": "🍲"
+  },
+  {
+    "category": "中式",
+    "name": "烤鴨",
+    "emoji": "🦆"
+  },
+  {
+    "category": "中式",
+    "name": "蔥油餅",
+    "emoji": "🫓"
+  },
+  {
+    "category": "日式",
+    "name": "燒肉",
+    "emoji": "🥩"
+  },
+  {
+    "category": "日式",
+    "name": "壽司",
+    "emoji": "🍣"
+  },
+  {
+    "category": "日式",
+    "name": "拉麵",
+    "emoji": "🍜"
+  },
+  {
+    "category": "日式",
+    "name": "丼飯",
+    "emoji": "🍚"
+  },
+  {
+    "category": "日式",
+    "name": "生魚片",
+    "emoji": "🐟"
+  },
+  {
+    "category": "日式",
+    "name": "壽喜燒",
+    "emoji": "🥘"
+  },
+  {
+    "category": "日式",
+    "name": "蛋包飯",
+    "emoji": "🍳"
+  },
+  {
+    "category": "韓式",
+    "name": "石鍋拌飯",
+    "emoji": "🍚"
+  },
+  {
+    "category": "韓式",
+    "name": "豆腐鍋",
+    "emoji": "🍲"
+  },
+  {
+    "category": "韓式",
+    "name": "韓式炸雞",
+    "emoji": "🍗"
+  },
+  {
+    "category": "韓式",
+    "name": "銅盤烤肉",
+    "emoji": "🥩"
+  },
+  {
+    "category": "韓式",
+    "name": "炸醬麵",
+    "emoji": "🥢"
+  },
+  {
+    "category": "美式",
+    "name": "SubWay",
+    "emoji": "🥪"
+  },
+  {
+    "category": "美式",
+    "name": "Costco",
+    "emoji": "🌭"
+  },
+  {
+    "category": "美式",
+    "name": "麥當勞",
+    "emoji": "🍟"
+  },
+  {
+    "category": "美式",
+    "name": "丹丹",
+    "emoji": "🍔"
+  },
+  {
+    "category": "美式",
+    "name": "披薩",
+    "emoji": "🍕"
+  },
+  {
+    "category": "美式",
+    "name": "肯德基",
+    "emoji": "🍗"
+  },
+  {
+    "category": "美式",
+    "name": "熱狗",
+    "emoji": "🌭"
+  },
+  {
+    "category": "美式",
+    "name": "漢堡",
+    "emoji": "🍔"
+  },
+  {
+    "category": "美式",
+    "name": "牛排",
+    "emoji": "🥩"
+  },
+  {
+    "category": "其他",
+    "name": "越南河粉",
+    "emoji": "🍜"
+  },
+  {
+    "category": "其他",
+    "name": "咖哩",
+    "emoji": "🍛"
+  },
+  {
+    "category": "其他",
+    "name": "義大利麵",
+    "emoji": "🍝"
+  },
+  {
+    "category": "其他",
+    "name": "泰式料理",
+    "emoji": "🍋"
+  },
+  {
+    "category": "其他",
+    "name": "沙拉",
+    "emoji": "🥗"
+  },
+  {
+    "category": "其他",
+    "name": "燉飯",
+    "emoji": "🍚"
+  },
+  {
+    "category": "其他",
+    "name": "夜市",
+    "emoji": "🍢"
+  },
+  {
+    "category": "其他",
+    "name": "港式飲茶",
+    "emoji": "🥟"
+  },
+  {
+    "category": "其他",
+    "name": "泡麵",
+    "emoji": "🍜"
+  }
+]

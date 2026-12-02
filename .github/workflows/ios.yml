@@ -1,0 +1,35 @@
+name: Build iPhone app
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Xcode project
+        run: |
+          command -v xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Build app and WidgetKit extension
+        run: |
+          xcodebuild -quiet -project DinnerRescue.xcodeproj -scheme DinnerRescue -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+      - name: Package for personal signing on Windows
+        run: |
+          set -eu
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/DinnerRescue.app Payload/
+          app=Payload/DinnerRescue.app
+          widget="$app/PlugIns/DinnerWidget.appex"
+          test -f "$widget/machine.png"
+          test -f "$app/index.html"
+          test -f "$widget/catalog.json"
+          codesign --force --sign - --entitlements Dinner.entitlements "$widget"
+          codesign --force --sign - --entitlements Dinner.entitlements "$app"
+          codesign --verify --deep --strict "$app"
+          ditto -c -k --keepParent Payload DinnerRescue.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DinnerRescue-iPhone
+          path: DinnerRescue.ipa
