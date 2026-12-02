@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -33,3 +33,4 @@ jobs:
         with:
           name: DinnerRescue-iPhone
           path: DinnerRescue.ipa
+
